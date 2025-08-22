@@ -1,0 +1,19 @@
+League,Strategy,Accuracy_Percent,Correct_Predictions,Total_Matches
+La Liga Spain,Iterative_Majority_Vote_OU_N1_to_25,72.96222664015905,1101,1509
+Serie A,Iterative_Majority_Vote_OU_N1_to_25,72.96296296296296,1182,1620
+Bundesliga 1,Iterative_Majority_Vote_OU_N1_to_25,75.51867219917013,910,1205
+Championship,Iterative_Majority_Vote_OU_N1_to_25,77.81365313653137,1687,2168
+Superliga,Iterative_Majority_Vote_OU_N1_to_25,65.76271186440678,582,885
+Eredivisie,Iterative_Majority_Vote_OU_N1_to_25,75.1030502885408,911,1213
+Jupiler League,Iterative_Majority_Vote_OU_N1_to_25,70.51177904142973,868,1231
+Liga I Portugal,Iterative_Majority_Vote_OU_N1_to_25,73.94190871369295,891,1205
+Liga MX,Iterative_Majority_Vote_OU_N1_to_25,64.49511400651465,990,1535
+Ligue 1 France,Iterative_Majority_Vote_OU_N1_to_25,71.53338224504769,975,1363
+Premier League,Iterative_Majority_Vote_OU_N1_to_25,74.0079365079365,1119,1512
+Scotland Premier League,Iterative_Majority_Vote_OU_N1_to_25,63.925438596491226,583,912
+Serie A Italy,Iterative_Majority_Vote_OU_N1_to_25,72.89036544850498,1097,1505
+Torneo De La Liga Profesional,Iterative_Majority_Vote_OU_N1_to_25,75.17102615694165,1868,2485
+Turkey Ligi 1,Iterative_Majority_Vote_OU_N1_to_25,79.53703703703704,859,1080
+La Liga 2 Spain,Iterative_Majority_Vote_OU_N1_to_25,80.43844856661046,1431,1779
+Ligue 2 France,Iterative_Majority_Vote_OU_N1_to_25,79.87243090007087,1127,1411
+Serie B Italy,Iterative_Majority_Vote_OU_N1_to_25,83.97260273972603,1226,1460
